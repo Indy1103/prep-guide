@@ -14,6 +14,7 @@ export type SectionContent = {
 export type Citation = {
   index: number;
   text: string;
+  href: string;
 };
 
 export type CoverageRow = {
@@ -195,23 +196,28 @@ export const clinicalSections: SectionContent[] = [
 export const citations: Citation[] = [
   {
     index: 1,
-    text: "Tan DHS, Hull MW, Onyegbule SO, et al. Canadian guideline on HIV pre- and postexposure prophylaxis: 2025 update. CMAJ. 2025;197:E1374-E1391."
+    text: "Tan DHS, Hull MW, Onyegbule SO, et al. Canadian guideline on HIV pre- and postexposure prophylaxis: 2025 update. CMAJ. 2025;197:E1374-E1391.",
+    href: "https://www.cmaj.ca/content/197/41/E1374"
   },
   {
     index: 2,
-    text: "Public Health Agency of Canada. HIV and AIDS: For health professionals. Canada.ca."
+    text: "Public Health Agency of Canada. HIV and AIDS: For health professionals. Canada.ca.",
+    href: "https://www.canada.ca/en/public-health/services/diseases/hiv-aids/health-professionals.html"
   },
   {
     index: 3,
-    text: "Public Health Agency of Canada. HIV factsheet: Biomedical prevention of HIV - PrEP and PEP. Canada.ca."
+    text: "Public Health Agency of Canada. HIV factsheet: Biomedical prevention of HIV - PrEP and PEP. Canada.ca.",
+    href: "https://www.canada.ca/en/public-health/services/publications/diseases-conditions/hiv-factsheet-biomedical-prevention-prep-pep.html"
   },
   {
     index: 4,
-    text: "Public Health Agency of Canada. STBBI prevention guide: Biomedical prevention. Canada.ca."
+    text: "Public Health Agency of Canada. STBBI prevention guide: Biomedical prevention. Canada.ca.",
+    href: "https://www.canada.ca/en/public-health/services/infectious-diseases/sexual-health-sexually-transmitted-infections/canadian-guidelines/stbbi-prevention-guide/biomedical.html"
   },
   {
     index: 5,
-    text: "Public Health Agency of Canada. Canadian Immunization Guide. Canada.ca."
+    text: "Public Health Agency of Canada. Canadian Immunization Guide. Canada.ca.",
+    href: "https://www.canada.ca/en/public-health/services/canadian-immunization-guide.html"
   }
 ];
 

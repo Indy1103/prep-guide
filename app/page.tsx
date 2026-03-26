@@ -61,7 +61,14 @@ export default function Home() {
               {citations.map((citation) => (
                 <li key={citation.index}>
                   <span className="font-semibold text-rosewood">[{citation.index}]</span>{" "}
-                  {citation.text}
+                  <a
+                    href={citation.href}
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    className="underline decoration-rosewood/35 transition-colors duration-200 hover:text-rosewood hover:decoration-rosewood"
+                  >
+                    {citation.text}
+                  </a>
                 </li>
               ))}
             </ol>
